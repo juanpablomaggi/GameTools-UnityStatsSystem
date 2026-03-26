@@ -1,0 +1,13 @@
+{
+  "name": "com.shank.gametools.statssystem",
+  "displayName": "Shank Game Tools - Stats System",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "description": "Create custom stats and modifiers for your game.",
+  "author": {
+    "name": "Juan Pablo Maggi (Shank)"
+  },
+  "testables": [
+    "StatsSystem.Test"
+  ]
+}
